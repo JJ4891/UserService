@@ -22,9 +22,7 @@ bin/
 *.iws
 *.iml
 *.ipr
-out/
-!**/src/main/**/out/
-!**/src/test/**/out/
+
 
 ### NetBeans ###
 /nbproject/private/
@@ -35,3 +33,81 @@ out/
 
 ### VS Code ###
 .vscode/
+
+### Security & Configuration Files ###
+# Application properties and environment-specific configurations
+application.properties
+application-*.properties
+application.yml
+application-*.yml
+.env
+.env.local
+.env.*.local
+secrets.properties
+secrets.yml
+
+# Database and connection credentials
+db.properties
+database.properties
+jdbc.properties
+datasource.properties
+
+# API keys and tokens
+.apikeys
+api-keys.properties
+api-keys.yml
+tokens.properties
+credentials.json
+credentials.properties
+oauth.properties
+
+# Private keys and certificates
+*.pem
+*.key
+*.p12
+*.jks
+*.keystore
+*.truststore
+*.crt
+*.cer
+*.pfx
+
+# AWS, GCP, Azure credentials
+aws-credentials.properties
+aws-credentials.yml
+gcp-credentials.json
+azure-credentials.properties
+
+# SSH keys
+.ssh/
+id_rsa
+id_rsa.pub
+known_hosts
+
+# Sensitive configuration
+config.local.properties
+local.properties
+*.local.properties
+override.properties
+secrets/
+.secrets/
+
+# Node and npm security
+node_modules/
+npm-debug.log
+.npmrc
+.npm-token
+
+# Docker secrets
+.dockerenv
+docker-compose.override.yml
+
+# IDE-specific secrets
+.idea/vcs.xml
+.idea/encodings.xml
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+.env.vault
+
