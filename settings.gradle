@@ -1,4 +1,6 @@
-rootProject.name = 'usermanagementservice'
+rootProject.name = 'roles-and-permissions'
 
 
-include 'userservice'
+include 'roles-and-permissions'
+
+// 1. Include the modules
